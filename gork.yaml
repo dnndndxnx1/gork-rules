@@ -1,0 +1,15 @@
+# NAME: Grok
+payload:
+  # Grok / xAI 官网 & 控制台
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN,api.x.ai
+  - DOMAIN,console.x.ai
+  - DOMAIN-SUFFIX,docs.x.ai
+
+  # 文档镜像（可选）
+  - DOMAIN-SUFFIX,grok.cadn.net.cn
+
+  # 关键词匹配
+  - DOMAIN-KEYWORD,grok
+  - DOMAIN-KEYWORD,xai
